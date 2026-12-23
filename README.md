@@ -1,4 +1,7 @@
 # UniTS
+
+> 這是 [licheng-xu-echo/UniTS](https://github.com/licheng-xu-echo/UniTS) 的複本，另外在 [`dataset/`](dataset/README.md) 附上 [figshare 資料集](https://doi.org/10.6084/m9.figshare.31338676)的 UniTS-Lib 和其他訓練資料。資料檔要先執行 `python dataset/restore.py` 還原；模型權重沒有收錄。以下是作者的原文說明。
+
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-orange)](https://ubuntu.com/) [![Python 3.11](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/) [![PyTorch 2.4.0+cu124](https://img.shields.io/badge/PyTorch-2.4.0%2Bcu124-red)](https://pytorch.org/) [![PyG 2.6.1](https://img.shields.io/badge/torch__geometric-2.6.1-green)](https://pytorch-geometric.readthedocs.io/) [![RDKit](https://img.shields.io/badge/Chemoinformatics-RDKit-blueviolet)](https://www.rdkit.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Update:** Web UI for UniTS is available at [UniTS-Web](https://github.com/licheng-xu-echo/UniTS-Web) 🎉
